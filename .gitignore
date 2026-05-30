@@ -1,0 +1,11 @@
+# Arquivos gerados em execução — não versionados
+Logs/
+Relatorios/
+Snapshots/
+
+# Pasta interna do Claude Code
+.claude/
+
+# Arquivos temporários do Windows
+Thumbs.db
+desktop.ini
