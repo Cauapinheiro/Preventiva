@@ -2,6 +2,10 @@
 
 Script PowerShell que coleta métricas críticas de um servidor Windows, gera relatórios HTML interativos com comparativo histórico e recomendações de ação para técnicos e gestores.
 
+**Por que criei:** a manutenção preventiva de servidores era feita conferindo item por item à mão. Este script faz a checagem completa em segundos, classifica cada ponto (OPERACIONAL / OBSERVAÇÃO / CRÍTICO), compara com a execução anterior para mostrar se a situação melhorou ou piorou e devolve um código de saída que pode ser lido pelo Zabbix ou Nagios.
+
+**Destaques:** PowerShell 5.1 sem dependências externas · 10 verificações (CPU, RAM, discos, antivírus, Windows Update, serviços, rede, tarefas agendadas, Event Viewer, uptime) · relatório HTML interativo com score de saúde de 0 a 100% · histórico em JSON · envio por e-mail opcional.
+
 ---
 
 ## Estrutura de Pastas
